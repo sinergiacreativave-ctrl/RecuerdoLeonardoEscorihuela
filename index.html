@@ -1,8 +1,218 @@
 <!DOCTYPE html>
 <html lang="es">
-<head><meta charset="UTF-8"><title>Recuerdo de Leonardo Escorihuela</title></head>
-<body style="font-family:sans-serif;text-align:center;padding:4rem;">
-  <h1>Leonardo Escorihuela</h1>
-  <p>Quien vive en el recuerdo de quienes lo aman, nunca muere del todo.</p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo Escorihuela (2004-2020) — Recuerdos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #0a0b0e;
+      --bg-charcoal: #17181c;
+      --surface: rgba(24, 26, 32, 0.88);
+      --text: #f8f9fa;
+      --muted: #b4bac6;
+      --blue: #1e63ff;
+      --blue-soft: rgba(30, 99, 255, 0.25);
+      --gold: #f5b942;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      color: var(--text);
+      font-family: "Poppins", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      padding: 24px 16px 56px;
+      background:
+        radial-gradient(circle at 85% 12%, rgba(30, 99, 255, 0.22), transparent 38%),
+        radial-gradient(circle at 12% 75%, rgba(245, 185, 66, 0.08), transparent 40%),
+        linear-gradient(160deg, var(--bg-dark) 0%, var(--bg-charcoal) 55%, #07080a 100%);
+      background-attachment: fixed;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    /* Portada principal */
+    .hero {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(30, 99, 255, 0.35);
+      background: #000;
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.65),
+        0 0 32px rgba(30, 99, 255, 0.18);
+      margin-bottom: 42px;
+    }
+
+    .hero img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Encabezado de la galería */
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .gallery-title {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      color: var(--text);
+      text-shadow: 0 2px 16px rgba(30, 99, 255, 0.4);
+      line-height: 1.2;
+    }
+
+    .gallery-divider {
+      width: 90px;
+      height: 3px;
+      margin: 10px auto 0;
+      border-radius: 99px;
+      background: linear-gradient(90deg, transparent, var(--blue), var(--gold), transparent);
+    }
+
+    /* Galería de 7 videos */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+      margin-bottom: 52px;
+    }
+
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 12px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(30, 99, 255, 0.55);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 18px var(--blue-soft);
+    }
+
+    .video-card video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      background: #000;
+      outline: none;
+    }
+
+    .video-label {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .video-label::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 8px rgba(245, 185, 66, 0.6);
+    }
+
+    /* Mensaje final */
+    .tribute-footer {
+      text-align: center;
+      padding: 36px 20px 12px;
+      border-top: 1px solid var(--border);
+      position: relative;
+    }
+
+    .tribute-footer p {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      color: var(--text);
+      line-height: 1.35;
+      max-width: 780px;
+      margin: 0 auto;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
+    }
+
+    .tribute-years {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <img src="portada.jpg" alt="Collage conmemorativo de Leonardo Escorihuela 2004-2020" />
+    </header>
+
+    <section aria-label="Galería de videos">
+      <div class="gallery-header">
+        <h1 class="gallery-title">Recuerdos en video</h1>
+        <div class="gallery-divider"></div>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video1.mp4"></video>
+          <p class="video-label">Video 1</p>
+        </article>
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video2.mp4"></video>
+          <p class="video-label">Video 2</p>
+        </article>
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video3.mp4"></video>
+          <p class="video-label">Video 3</p>
+        </article>
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video4.mp4"></video>
+          <p class="video-label">Video 4</p>
+        </article>
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video5.mp4"></video>
+          <p class="video-label">Video 5</p>
+        </article>
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video6.mp4"></video>
+          <p class="video-label">Video 6</p>
+        </article>
+        <article class="video-card">
+          <video controls preload="metadata" playsinline src="videos/video7.mp4"></video>
+          <p class="video-label">Video 7</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="tribute-footer">
+      <p>Gracias por el camino compartido; tu luz y tu recuerdo permanecerán siempre con nosotros.</p>
+      <div class="tribute-years">Leonardo Escorihuela · 2004 – 2020</div>
+    </footer>
+  </main>
 </body>
 </html>
